@@ -29,7 +29,7 @@ if (!API_KEY) {
   process.exit(0);
 }
 
-const FIRECRAWL_URL = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_URL = "https://api.firecrawl.dev/v2/scrape";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -43,7 +43,7 @@ function pushDebug(entry) {
   if (DEBUG_CALLS.length > 30) DEBUG_CALLS.shift();
 }
 
-// Wraps the Firecrawl /v1/scrape call. Returns { markdown, html, json, status }
+// Wraps the Firecrawl /v2/scrape call. Returns { markdown, html, json, status }
 // or null on failure. `formats` is one of ["markdown", "html", "rawHtml"].
 // On failure we log the response status + body sample so we can diagnose
 // from the workflow log without re-running the API.
@@ -58,7 +58,7 @@ async function firecrawl(url, { formats = ["html"], timeoutMs = 45000 } = {}) {
         "Content-Type": "application/json",
       },
       signal: ctrl.signal,
-      body: JSON.stringify({ url, formats, onlyMainContent: false }),
+      body: JSON.stringify({ url, formats, onlyMainContent: false, maxAge: 0 }),
     });
     const bodyText = await r.text();
     if (!r.ok) {
@@ -180,9 +180,9 @@ async function firecrawlExtract(url, { schema, timeoutMs = 60000 } = {}) {
       signal: ctrl.signal,
       body: JSON.stringify({
         url,
-        formats: ["json"],
-        jsonOptions: { schema },
+        formats: [{ type: "json", schema }],
         onlyMainContent: false,
+        maxAge: 0,
       }),
     });
     const bodyText = await r.text();

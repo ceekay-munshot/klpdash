@@ -22,7 +22,7 @@ const STATUS_PATH   = resolve(__dirname, "../public/data/pli-renewable-refresh-s
 // the GHA log viewer.
 const DEBUG_PER_SOURCE = [];
 
-const FIRECRAWL_URL = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_URL = "https://api.firecrawl.dev/v2/scrape";
 const API_KEY = process.env.FIRECRAWL_API_KEY;
 
 if (!API_KEY) {
@@ -83,9 +83,9 @@ async function firecrawlExtract(url, label, category) {
       headers: { "Authorization": `Bearer ${API_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         url,
-        formats: ["json"],
-        jsonOptions: { schema: COMPANY_EXTRACT_SCHEMA },
+        formats: [{ type: "json", schema: COMPANY_EXTRACT_SCHEMA }],
         onlyMainContent: false,
+        maxAge: 0,
       }),
     });
     entry.fc_status = r.status;
