@@ -279,7 +279,7 @@ let LAST_FIRECRAWL_RESPONSE = null;
 async function scrapeRecentViaFirecrawl() {
   const url = "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading";
   console.log("\nFirecrawl: fetching recent disclosures from NSE web UI...");
-  const r = await fetch("https://api.firecrawl.dev/v1/scrape", {
+  const r = await fetch("https://api.firecrawl.dev/v2/scrape", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${process.env.FIRECRAWL_API_KEY}`,
@@ -287,9 +287,9 @@ async function scrapeRecentViaFirecrawl() {
     },
     body: JSON.stringify({
       url,
-      formats: ["json", "markdown"],   // also pull markdown so we can SEE what page Firecrawl rendered
-      jsonOptions: { schema: FIRECRAWL_INSIDER_SCHEMA },
+      formats: [{ type: "json", schema: FIRECRAWL_INSIDER_SCHEMA }, "markdown"],   // also pull markdown so we can SEE what page Firecrawl rendered
       onlyMainContent: false,
+      maxAge: 0,
     }),
   });
   if (!r.ok) {

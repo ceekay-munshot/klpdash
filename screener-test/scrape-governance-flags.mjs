@@ -34,7 +34,7 @@ const SCREENER_PATH = resolve(__dirname, "../public/data/screener-companies.json
 const CURATED_PATH  = resolve(__dirname, "static/known-sebi-cases.json");
 const OUT_PATH      = resolve(__dirname, "../public/data/governance-flags.json");
 
-const FIRECRAWL_URL = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_URL = "https://api.firecrawl.dev/v2/scrape";
 const API_KEY = process.env.FIRECRAWL_API_KEY;
 
 // ---------- Source list ----------
@@ -168,9 +168,9 @@ async function firecrawlExtract(src) {
       headers: { Authorization: `Bearer ${API_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         url,
-        formats: ["json"],
-        jsonOptions: { schema },
+        formats: [{ type: "json", schema }],
         onlyMainContent: false,
+        maxAge: 0,
       }),
     });
     entry.fc_status = r.status;
