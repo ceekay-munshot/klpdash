@@ -1,13 +1,357 @@
 {
-  "generated_at": "2026-06-07T06:00:00.000Z",
+  "generated_at": "2026-12-16T02:14:28.000Z",
   "source": "Per-company AR extraction (Screener.in PDFs + IR sites) — Claude.ai routine, daily batch of 20",
-  "as_of": "2026-06-07",
+  "as_of": "2026-12-16",
   "companies": {
-    "INOXINDIA": {
-      "report_year": "FY2024-25",
+    "BOSCHLTD": {
+      "report_year": "FY2025-26",
       "geography": {
-        "domestic_pct": 47,
-        "export_pct": 53,
+        "domestic_pct": 92,
+        "export_pct": 8,
+        "export_us_pct": null,
+        "export_europe_pct": 6,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "MD&A: exports of ₹14,916 Mio (~7.8% of sales) are mostly manufactured goods to other Bosch group companies (Power Solutions, Mobility Aftermarket); ~75% of exports go to Robert Bosch, Germany. Supply-chain risk section mentions exploring other sourcing options and reducing import dependency (rare-earth restrictions), but no China+1 export framing."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "MD&A: favourable monsoon, higher MSPs and improved rural cash flows boosted tractor and 2W demand; no rural revenue share disclosed."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": "No government/PSU revenue share disclosed; revenue is OEM/aftermarket automotive (Automotive Products segment ₹178,074 Mio of ₹200,347 Mio)."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Financial risk note: the Company does not have borrowings as at March 31, 2026 and 2025; no interest-bearing borrowings (debt-free)."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": "CG report: significant commodity usage is steel (₹3,050 Mio), aluminium (₹1,845 Mio), copper (₹696 Mio), none hedged; no crude/petrochemical raw-material disclosure."
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": null,
+        "hedging_policy": "Hedges net USD/EUR exposures (largely import payables) with forward contracts and currency options per internal guidelines; derivatives used only for hedging, not speculation; forex monitored daily.",
+        "evidence": "Fin. risk note (consol.): net FX liability exposure USD ₹3,671 Mio, EUR ₹10,250 Mio; 1% INR/USD move = ₹37 Mio; outstanding forwards USD 8 / EUR 11 (buy, underlying imports). Company is a net importer."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": "Only a general reference to government 'production-linked schemes' for alternative energy; no statement that Bosch is approved under or received PLI incentive. Export incentives ₹280 Mio recognised."
+      },
+      "confidence": "High"
+    },
+    "KFINTECH": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 87,
+        "export_pct": 13,
+        "export_us_pct": 1,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": 8,
+        "export_other_pct": 4
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Segment note (consol.): Within India ₹11,360.10 Mn, outside India ₹1,654.83 Mn of ₹13,014.93 Mn. International growth (12.2% of revenue per MD&A, +556.6% YoY) driven by acquisition of Ascent Fund Services (consolidated from 1 Oct 2025); no China+1/supply-chain framing."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "MD&A notes MF/investor participation expanding into tier-2/tier-3 cities; no rural revenue share disclosed."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": "Serves NPS (CRA) and government pension schemes / government institutions; share of revenue from government clients not disclosed."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Fin. risk note: the Group does not have any borrowings; no variable rate borrowings (debt-free)."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 1,
+        "hedging_policy": "No hedging: there are no derivative contracts; FX exposure (USD, MYR, AUD, THB etc.) is small and unhedged.",
+        "evidence": "Proxy: Segment note USA revenue ₹149.37 Mn of ₹13,014.93 Mn (1.1%). Unhedged USD receivables ₹55.97 Mn, payables ₹12.32 Mn at 31 Mar 2026."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "confidence": "High"
+    },
+    "PRIVISCL": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 33,
+        "export_pct": 67,
+        "export_us_pct": 21,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": true,
+        "strength": "strong",
+        "evidence": "Consol. segment note (₹ lakhs): India 83,126.02, Outside India 171,050.36 of 254,176.38 (USA 52,342.23; Switzerland 24,545.43). AR: 'Privi's growth journey has been closely aligned with the China +1 opportunity' - strengthened position in Europe; ~70% sales from exports, well placed as customers diversify supply chains to partners outside China."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 77,
+        "evidence": "Consol. interest-rate risk note (₹ lakhs, 31 Mar 2026): variable-rate borrowings 77,789.29 vs fixed-rate borrowings 23,200.00 -> 77% floating; exposed primarily to USD SOFR, partly managed via interest rate swaps."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": "Key raw material is Crude Sulphate Turpentine (CST, pine-based by-product sourced from 60+ pulp mills) / gum turpentine oil - not crude-oil derived; MD&A notes Brent >US$100 raised energy/input and logistics costs. No crude-derived % disclosed."
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 21,
+        "hedging_policy": "Natural hedge (over 55% of raw materials imported, >65% of finished goods exported) plus forward contracts (mostly <1 year) and USD-denominated borrowings; currency swap on ₹7,400 lakh rupee loan; IRS on SOFR debt.",
+        "evidence": "Proxy: USA revenue ₹52,342.23 lakh of ₹254,176.38 lakh (20.6%). Fin. risk note: net USD exposure 419.94 lakh USD; 3% USD move = ₹1,192.47 lakh PBT."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": "PLI mentioned only in macro/industry context; no approval or incentive received by Privi."
+      },
+      "confidence": "High"
+    },
+    "SUNPHARMA": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 34,
+        "export_pct": 66,
+        "export_us_pct": 30,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 36
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Segment note (₹ Mn, FY26): India 196,941.9; USA 176,198.6; Emerging markets 116,837.2; RoW 92,223.4 (W. Europe, Canada, Israel, Japan, ANZ); total 582,201.1. MD&A: US environment challenging (pricing pressure, tariff uncertainty), US formulations -0.9% to US$1,904 Mn; no China+1 / supply-chain-shift framing for growth."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "MD&A: India business (~33% of revenue) expanding presence across Tier-II and Tier-III markets; no rural revenue share disclosed."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 100,
+        "evidence": "Fin. risk note: Group has loan facilities on floating interest rate; 50bp change = ₹204.1 Mn profit impact, implying ~₹40,820 Mn floating vs total borrowings ₹40,816.1 Mn (31 Mar 2026) -> ~100% floating (computed)."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": "CG report: the Company does not have any exposure on commodities directly; no crude/petrochemical raw-material disclosure."
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 30,
+        "hedging_policy": "Uses forwards, options, currency swaps and FC liabilities to hedge highly probable forecast transactions (cash flow hedges) and recognised assets/liabilities; outstanding sold USD forwards USD 582 Mn, USD options 125 Mn, USD/INR currency swaps USD 400 Mn.",
+        "evidence": "Proxy: US segment revenue ₹176,198.6 Mn of ₹582,201.1 Mn (30%). FX exposure: USD receivables ₹103,064.5 Mn, USD borrowings ₹10,182.4 Mn; 5% INR strengthening cuts profit ~₹4,826.9 Mn. Hedge loss in revenue ₹1,478.2 Mn."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": "No PLI approval/incentive stated. Other operating revenue includes unspecified government grants of ₹1,986.3 Mn (FY25: ₹4,252.3 Mn) recognised by parent and Indian subsidiaries - not identified as PLI."
+      },
+      "confidence": "High"
+    },
+    "GLENMARK": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 22,
+        "export_pct": 78,
+        "export_us_pct": 42,
+        "export_europe_pct": 19,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 17
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Segment note (₹ Mn, FY26): India 37,236.91; North America 71,390.00; Europe 31,793.60; LatAm & RoW 29,404.60; total 169,825.11. NA jump (+136.6%) driven by upfront/deferred out-licensing income for ISB 2001 (AbbVie, US$700 Mn upfront); underlying NA 'broadly stable'. No China+1/supply-chain diversification framing."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Consol. notes: borrowings nil at 31 Mar 2026 (₹21,941.95 Mn at 31 Mar 2025); SOFR-linked long-term borrowings USD Nil (FY25: USD 60 Mn). Debt-free at year-end."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 42,
+        "hedging_policy": "Structured FX risk framework; natural hedges by balancing revenue, cost and currency, with forward exchange contracts used where considered appropriate per approved risk policies.",
+        "evidence": "Proxy: North America revenue ₹71,390 Mn of ₹169,825.11 Mn (42%, inflated by ISB 2001 licensing income). Net USD short-term exposure ₹794.07 Mn; 10% INR move = ₹79.41 Mn. Also USD 96 Mn advance for long-term export supply."
+      },
+      "pli_scheme": {
+        "is_beneficiary": true,
+        "revenue_pct": null,
+        "evidence": "Revenue note: Other operating revenue (₹2,711.08 Mn consol.; ₹5,058.76 Mn standalone) 'primarily comprises of Export incentives, Sale of scrap, Production linked incentive and others' - PLI amount not separately disclosed."
+      },
+      "confidence": "High"
+    },
+    "TORNTPHARM": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 58,
+        "export_pct": 42,
+        "export_us_pct": 10,
+        "export_europe_pct": 9,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 23
+      },
+      "china_plus_one": {
+        "narrative_present": true,
+        "strength": "moderate",
+        "evidence": "MD&A (industry): 'China Plus One' strategy presents a significant opportunity for India to emerge as preferred CDMO destination - industry-level only, not attributed to Torrent's growth. Company export momentum via geographic diversification (US, Germany, Brazil, RoW ~42% of revenue)."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "Business overview: India business enhances access to affordable generics 'particularly in rural and underserved areas' (with JB Pharma acquisition); no rural revenue share disclosed."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 8,
+        "evidence": "Consol. note 39 interest rate risk: rupee borrowings ₹533.75 cr + FC borrowings ₹634.19 cr (USD 67 Mn) at variable rate vs ₹13,866.47 cr fixed rate (post JB Pharma acquisition) -> ~8% floating. 100bp change = ₹11.68 cr pre-tax."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 10,
+        "hedging_policy": "Major exposures USD & EUR; hedges trade receivables and forecast cash flows up to 24 months forward with FX forwards (cash flow hedges, 1:1 ratio); cross-currency swaps on FC borrowings.",
+        "evidence": "Segment note 38: USA revenue ₹1,362.65 cr of ₹13,979.73 cr (~10%, proxy for USD revenue). FRM note: 'major part of the Group's revenue is in foreign currency and major part of the costs are in Indian Rupees'."
+      },
+      "pli_scheme": {
+        "is_beneficiary": true,
+        "revenue_pct": 1,
+        "evidence": "Consol. other operating income: Production linked incentive income ₹146.56 cr (FY25 ₹116.45 cr) ≈1% of revenue from operations ₹13,979.73 cr; PLI receivable ₹145.97 cr."
+      },
+      "confidence": "High"
+    },
+    "EICHERMOT": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 85,
+        "export_pct": 15,
+        "export_us_pct": null,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "moderate",
+        "evidence": "No China+1 framing. MD&A: Royal Enfield international volumes 1,20,634 units (+20% YoY) across 80+ countries; CKD plants in Thailand/Brazil etc. 'de-risking' manufacturing footprint; supplier base diversified across geographies (ERM: geographic concentration risk). VECV exports +33.9% to 6,933 units."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": "MD&A: CV industry supported by govt logistics/infra initiatives (PM Gati Shakti, PM e-Drive); VECV (equity-accounted JV, not in consolidated revenue) sells buses to STUs. No govt revenue share disclosed."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Consol. FRM note: Group's borrowings affected by interest rate fluctuation are 'very insignificant to the size and operations of the Group' - effectively debt-free; large surplus funds in MFs/bonds."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": "ERM: fluctuations in commodity prices, 'particularly metals & oil', can disrupt production; mitigated via alternate vendors and strategic inventory. No % disclosed."
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": null,
+        "hedging_policy": "Uses foreign currency forward contracts (cash flow hedges) to hedge FX risk on trade receivables; mainly exposed to USD, EUR, GBP, BRL; 5% FX move sensitivity ₹61.88 cr deemed not material.",
+        "evidence": "Consol. note 47: net USD monetary assets USD 5.17 cr vs liabilities 0.47 cr; 5% USD move = ₹22.24 cr PBT impact."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": "Chairman's/MD&A mention PLI scheme only as a govt initiative supporting the industry; no PLI approval or incentive income disclosed for the company."
+      },
+      "confidence": "High"
+    },
+    "CAMS": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 100,
+        "export_pct": 0,
+        "export_us_pct": null,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "none",
+        "evidence": "Domestic RTA/fintech services business; consol. revenue note: India ₹151,489.86 lakh vs other countries ₹135.04 lakh of ₹151,624.90 lakh (~0.1%); BRSR: exports 0.09% of turnover. No China+1 narrative."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Effectively debt-free: MD&A cites 'debt-free balance sheet'; only borrowing is ₹47.89 lakh unsecured 7% fixed-rate loan from directors of subsidiary Think Analytics. Interest rate risk arises only from short-term floating-rate investments."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 0,
+        "hedging_policy": "No hedging; FX exposure limited to USD-denominated software development income/consultancy and licence purchases, not material (net USD exposure ₹88.17 lakh; 5% move = ₹4.41 lakh).",
+        "evidence": "Consol. FRM note (i) Currency risk: 'The Group has not entered into any hedges for currency risk.' Foreign revenue ₹135.04 lakh (~0.1% of revenue)."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "confidence": "High"
+    },
+    "UNOMINDA": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 89,
+        "export_pct": 11,
         "export_us_pct": null,
         "export_europe_pct": null,
         "export_asia_ex_china_pct": null,
@@ -16,7 +360,50 @@
       "china_plus_one": {
         "narrative_present": true,
         "strength": "moderate",
-        "evidence": "INOX India secured a significant order from Australia for Oxygen, Nitrogen, and CO2 IMO containers directly competing with Chinese suppliers. User base spans 100+ countries served via after-sales support network in 30+ countries. Q4 FY25 export revenue ₹205 Cr = 53% of Q4 revenue (up sharply YoY). FY25 total revenue ₹1,354 Cr; export ~53% (~₹718 Cr) based on Q4 FY25 export data. Export growth narrative present in quarterly results commentary; no explicit 'China+1' framing found in available MD&A."
+        "evidence": "MD&A (industry): India as export hub 'capitalising on the China Plus One supply chain realignment'; tier-1s using India under 'China Plus One'. Company: CFO cites ₹390 cr CV seating export orders from European/North American customers, exports as 'most deliberate' lever; ERM: geographic diversification of export mix vs US tariffs. Not explicitly tied to China+1. Revenue note: Outside India ₹2,175.01 cr / ₹19,657.59 cr."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "MD&A: domestic demand supported by 'resilient rural demand' and stabilised rural economy; no rural revenue share disclosed (BRSR rural 45.79% relates to wage cost, not revenue)."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 69,
+        "evidence": "Consol. FRM note (ii): floating interest rate borrowings ₹1,750.26 cr vs fixed ₹787.03 cr; total ₹2,537.29 cr -> ~69% floating. 50bp change = ₹8.75 cr PBT."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": "No crude % disclosed. ERM: key RM price risk 'particularly aluminium, copper, and electronic components', passed through to OEMs. Sustainability: RM usage incl. plastic 40,113.96 MT, rubber 1,067.58 MT vs aluminium 99,989.71 MT, steel 18,863.40 MT."
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": null,
+        "hedging_policy": "Partly hedges via forward exchange contracts for sales and purchase transactions and partly natural hedge by purchasing goods/services from the respective countries; main exposures USD and EUR.",
+        "evidence": "Consol. FRM note (i): 1% FX move - USD receivables ₹2.44 cr, USD payables ₹(3.63) cr, EUR borrowings ₹(2.27) cr. ERM rates forex risk Low-to-Medium with 'disciplined hedging framework'."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": "Chairman/MD&A mention ₹5,940 cr Auto PLI allocation only as an industry tailwind; government grant notes show only EPCG, state IPS (Maharashtra PSI 2013, Gujarat) incentives (₹156.64 cr accrued) and export incentives - no PLI approval/income disclosed."
+      },
+      "confidence": "High"
+    },
+    "NAVINFLUOR": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 33,
+        "export_pct": 67,
+        "export_us_pct": 23,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 44
+      },
+      "china_plus_one": {
+        "narrative_present": true,
+        "strength": "moderate",
+        "evidence": "MD&A has a 'China+1 Strategy' section: MNCs adopt China+1 to diversify sourcing and India is an attractive alternative as global companies 'diversify supply chains to reduce reliance on China' (industry-level). Company growth (CDMO +59.39%, Specialty +43.94%) attributed to new molecules, capacity ramp-up and global innovator demand, not explicitly to China+1. Segment: Outside India ₹2,203.78 cr / ₹3,313.90 cr."
       },
       "rural": {
         "revenue_pct": null,
@@ -24,30 +411,30 @@
       },
       "govt_capex": {
         "revenue_pct": null,
-        "evidence": "Industrial gases division serves hydrogen/green energy infrastructure and LNG dispensing projects linked to government energy transition plans. Some government-linked capex exposure but revenue % not disclosed."
+        "evidence": null
       },
       "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
+        "floating_rate_liability_pct": 100,
+        "evidence": "Consol. note 47(b): borrowings bearing floating rate ₹1,226.35 cr (FY25 ₹1,440.73 cr) = entire borrowings (non-current ₹940.01 cr + current ₹286.34 cr). 50bp change = ₹6.13 cr PBT."
       },
       "crude_exposure": {
         "raw_material_pct": null,
-        "evidence": null
+        "evidence": "No crude-derived share disclosed. Board's report: key RMs fluorspar, sulphur (prices rose), boric acid, chloroform (declined y-o-y); MD&A threat: industry depends heavily on imported raw materials, price volatility."
       },
       "inr_exposure": {
-        "usd_revenue_pct": 40,
-        "hedging_policy": null,
-        "evidence": "FY25 total revenue ₹1,354 Cr. Export ~53% of revenue. Industrial Gases division 61% of FY25 revenue (largest); LNG 19%; Cryo Scientific ~20%. Exports to 100+ countries; USD revenue estimated ~40% of total (mix of USD, EUR, and other currencies across global industrial gas markets)."
+        "usd_revenue_pct": 23,
+        "hedging_policy": "Board-approved FX risk policy; selectively hedges net transaction exposures in major currencies using spot and forward contracts; export/import exposure hedged on a continuous basis.",
+        "evidence": "Segment note 43: USA revenue ₹761.28 cr of ₹3,313.90 cr (~23%, proxy for USD revenue); Others ₹1,442.50 cr. Forward sell contracts USD 3.00 cr (₹283.64 cr), EUR 0.39 cr; unhedged USD receivables ₹153.68 cr."
       },
       "pli_scheme": {
         "is_beneficiary": false,
         "revenue_pct": null,
-        "evidence": null
+        "evidence": "PLI mentioned only in MD&A industry context (pharma/chemicals policy support); no company PLI approval or incentive disclosed."
       },
-      "confidence": "Medium"
+      "confidence": "High"
     },
-    "ABB": {
-      "report_year": "CY2024",
+    "PIDILITIND": {
+      "report_year": "FY2025-26",
       "geography": {
         "domestic_pct": 90,
         "export_pct": 10,
@@ -57,86 +444,43 @@
         "export_other_pct": null
       },
       "china_plus_one": {
-        "narrative_present": true,
-        "strength": "moderate",
-        "evidence": "ABB India CEO stated: 'Export hub to support other geographies' — ABB India is being positioned as a global manufacturing hub. Exported to 50+ countries in CY2024. CEO stated India is on track to become ABB's third-largest market globally. Record revenue ₹12,188 Cr in CY2024 (+17% YoY), record orders ₹13,079 Cr. Operates across 23 diverse market segments. Positioned as export manufacturing base for parent's Asia-Pacific supply chain — no explicit China+1 attribution in available sources."
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Segment note: revenue Outside India ₹1,466.84 cr of ₹14,600.83 cr (largely overseas subsidiaries); no country >10% of export revenue. MD&A: 'Imposition of Tariffs in key markets impacted exports'. No China+1/supply-chain diversification framing."
       },
       "rural": {
         "revenue_pct": null,
-        "evidence": null
+        "evidence": "Revenue split by rural markets not disclosed. BRSR: 15% of wages paid in rural and 14% in semi-urban locations (not revenue)."
       },
       "govt_capex": {
-        "revenue_pct": 38,
-        "evidence": "ABB India serves Indian Railways (traction electronics, signalling, transformers), state/central utilities (T&D switchgear, transformers), and public infrastructure projects across Electrification, Motion, Process Automation, and Robotics segments. Indirect exposure through EPCs at approximately 35–40% of revenue. Government capex is a key demand driver; exact revenue % for direct government contracts not disclosed separately."
+        "revenue_pct": null,
+        "evidence": "Not disclosed. MD&A: government programmes, capex and infrastructure/construction spending cited as demand drivers; no single customer ≥10% of revenue."
       },
       "rate_sensitive": {
         "floating_rate_liability_pct": null,
-        "evidence": null
+        "evidence": "Essentially debt-free: consolidated borrowings only ₹105.91 cr (current; WCDL ₹83.44 cr, overdraft ₹14.29 cr, factoring ₹8.18 cr at subsidiaries). Risk note: Group mainly exposed to interest rate risk via investments in mutual funds; fixed/floating split not disclosed."
       },
       "crude_exposure": {
         "raw_material_pct": null,
-        "evidence": null
+        "evidence": "CG report: 'Certain key raw materials and packing materials ... are derivatives of commodities such as crude oil, paper, aluminium'; no commodity hedging. MD&A: West Asia conflict caused steep rise in prices of all major inputs. Share of crude-derived RM (e.g. VAM) not quantified."
       },
       "inr_exposure": {
-        "usd_revenue_pct": 10,
-        "hedging_policy": null,
-        "evidence": "Export revenue approximately 10% of CY2024 total of ₹12,188 Cr. ABB India exports to 50+ countries primarily within ABB global group's Asia-Pacific supply network. USD revenue estimated ~10% of total. ABB India follows January–December calendar year."
+        "usd_revenue_pct": null,
+        "hedging_policy": "Net importer: forward contracts (≤90 days) taken on net trade import exposure (imports minus exports, netted against EEFC balances), backed by actual trade; no speculation.",
+        "evidence": "Financial risk note (E): exposures in USD, EUR, GBP; forward contracts cover foreign currency payments net of receipts; buy forwards maturing <6 months. Outside India revenue ₹1,466.84 cr (10%); BRSR exports 7.01% of standalone turnover."
       },
       "pli_scheme": {
         "is_beneficiary": false,
         "revenue_pct": null,
         "evidence": null
       },
-      "confidence": "Medium"
+      "confidence": "High"
     },
-    "PREMIERENE": {
-      "report_year": "FY2024-25",
+    "MCX": {
+      "report_year": "FY2025-26",
       "geography": {
-        "domestic_pct": 96,
-        "export_pct": 4,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "weak",
-        "evidence": "Premier Energies is India's second-largest integrated solar cell and module manufacturer (3.2 GW total cell capacity as of FY25). Some international customers prefer India-made solar modules amid tariff/geopolitical pressures on Chinese panels, but the company does not explicitly frame strategy around China+1 in available MD&A summaries. Export share ~4% of FY25 revenue of ₹6,652 Cr (exports <1% in FY26 per latest data)."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "Solar modules predominantly sold to government-tendered utility-scale solar projects (SECI, state DISCOMs, PM Kusum, ISTS-linked) and large IPPs. Indian solar capacity additions are predominantly government-funded or government-tendered. Domestic share is ~96% and near-entirety of India market is government/regulated-utility linked. Revenue % from specifically government-tendered projects not disclosed."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 4,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹6,652 Cr (+110% YoY); domestic 96%, export ~4% (~₹266 Cr). Product mix: solar modules 74%, cells 23%, other 3%. 1.2 GW TOPCon solar cell line commissioned in FY25 taking total cell capacity to 3.2 GW."
-      },
-      "pli_scheme": {
-        "is_beneficiary": true,
-        "revenue_pct": null,
-        "evidence": "Premier Energies is a confirmed beneficiary of India's Solar PLI scheme (PLI for High Efficiency Solar PV Modules). Manufacturing capacity expansion to 3.2 GW cells linked to PLI commitments. No confirmed PLI tranche received as of Sep 2025; PLI incentives support scale-up with exact PLI incentive income not yet material or separately disclosed."
-      },
-      "confidence": "Medium"
-    },
-    "IPCALAB": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 45,
-        "export_pct": 55,
+        "domestic_pct": 100,
+        "export_pct": 0,
         "export_us_pct": null,
         "export_europe_pct": null,
         "export_asia_ex_china_pct": null,
@@ -145,7 +489,7 @@
       "china_plus_one": {
         "narrative_present": false,
         "strength": "none",
-        "evidence": null
+        "evidence": "Segment note 34: single business segment; 'the Group renders services only in the domestic market in India and there is no geographical segment'."
       },
       "rural": {
         "revenue_pct": null,
@@ -157,26 +501,241 @@
       },
       "rate_sensitive": {
         "floating_rate_liability_pct": null,
-        "evidence": null
+        "evidence": "Debt-free: financial risk note - 'Since the Group has no borrowings, exposure to risk of change in market interest rate is nil.'"
       },
       "crude_exposure": {
         "raw_material_pct": null,
-        "evidence": null
+        "evidence": "No raw-material exposure (exchange). Indirect: crude oil & natural gas derivatives are a core product; crude oil futures ADT ₹9,512 cr in FY26 vs ₹6,470 cr; volumes benefit from energy price volatility."
       },
       "inr_exposure": {
-        "usd_revenue_pct": 55,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹8,940 Cr (+16% YoY); consolidated net profit ₹738 Cr (+35% YoY). Revenue from outside India ~₹4,898 Cr = 55% of total. Business mix: domestic branded generics ~45% (Zerodol, Revelol, CTD brands); API exports ~20%; regulated market formulation exports (UK, Canada) ~12%; emerging market branded generic exports ~15%; institutional ~8%. USD revenue estimated ~55% of total (API sales to US/EU buyers + branded generics in USD markets + regulated formulations)."
+        "usd_revenue_pct": 0,
+        "hedging_policy": "No forward contracts; few foreign-currency transactions, small unhedged exposures.",
+        "evidence": "Financial risk note: 'As the volume of the transactions are few, the Company has not entered in foreign exchange forward exchange contracts.' All revenue (₹2,302 cr consolidated revenue from operations) from domestic market."
       },
       "pli_scheme": {
         "is_beneficiary": false,
         "revenue_pct": null,
         "evidence": null
       },
-      "confidence": "Medium"
+      "confidence": "High"
     },
-    "CPPLUS": {
-      "report_year": "FY2024-25",
+    "ZYDUSLIFE": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 36,
+        "export_pct": 64,
+        "export_us_pct": 43,
+        "export_europe_pct": 10,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 11
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "moderate",
+        "evidence": "Segment note 44 (by customer location, ₹ Mn): India 97,179; US 117,171; Europe 26,753 (up from 4,020, Amplitude Surgical acquisition); Others 30,381; total 271,484. MD&A: North America Formulations largest business (44% of sales). Global expansion via acquisitions; no explicit China+1/supply-chain-shift framing."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": "Not disclosed. MD&A (Consumer Wellness/FMCG context): 'Rural markets remained relatively stronger for most of the year'; Tier II/III cities drove growth."
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 81,
+        "evidence": "Borrowings note 20/24 (₹ Mn): total 117,695 (non-current 31,880 + current 85,815). Variable: EURIBOR term loans 73,046, MCLR 80, PCFC SOFR 4,743, T-bill 1,500, overnight-rate 14,582, EURIBOR WC 1,202 = 95,153 (~81%). Others: 2.5% loan 553; loans from others 21,989 secured by G-secs (rate not stated). +0.5% rate = ₹356 Mn PAT hit."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 43,
+        "hedging_policy": "Relies mainly on natural hedge (foreign currency revenues aligned with expenses/liabilities, FC debt); appropriate hedging strategies per risk framework; fair-value and net-investment hedge accounting used where applicable.",
+        "evidence": "Proxy: US revenue ₹117,171 Mn of ₹271,484 Mn (segment note). Risk note 51: exposure primarily USD; net USD exposure ₹65,477 Mn (receivables 76,631); 'operations in foreign currency create natural foreign currency hedge'; ±11% USD = ±₹5,278 Mn PAT."
+      },
+      "pli_scheme": {
+        "is_beneficiary": true,
+        "revenue_pct": null,
+        "evidence": "Revenue note: 'Group is eligible for claiming benefits under the PLI Scheme of the Government of India'; PLI income ₹345 Mn in FY26 (₹3,000 Mn in FY25) within other operating revenue of ₹271,484 Mn (~0.1%). PLI-linked product sales not disclosed."
+      },
+      "confidence": "High"
+    },
+    "SONACOMS": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 56,
+        "export_pct": 44,
+        "export_us_pct": 25,
+        "export_europe_pct": 15,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 3
+      },
+      "china_plus_one": {
+        "narrative_present": true,
+        "strength": "moderate",
+        "evidence": "MD&A: 'global mobility supply chain is seeing signs of structural realignment... OEMs and Tier-1s build more resilient and diversified supply chains'; India emerging as export hub - opportunity in North America/Europe. But Outside India revenue fell to ₹18,869 Mn (FY25 ₹20,985 Mn); North America ₹10,962 Mn (₹13,370 Mn); growth came from India/railways; Q1 hit by China rare-earth export controls."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": "Not disclosed. Acquired Escorts Kubota railway business (brakes, couplers, dampers for Indian Railways - Vande Bharat/Amrit Bharat/Metro opportunity); non-automotive revenue rose to 31% from 9% (railways + off-highway), railway share not separately stated."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 100,
+        "evidence": "Interest rate risk note (₹ Mn): variable rate borrowings 2,426.85, fixed rate nil, total 2,426.85 (FY25: 134.63). Includes T-bill-linked WCDL ₹740 Mn and EPC ₹1,450 Mn. +1% rate = ₹9.58 Mn PAT impact. Low leverage (net cash post ₹24,000 Mn QIP)."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 25,
+        "hedging_policy": "Hedges export receivables with foreign exchange forward contracts (USD/EUR/JPY), designated as cash flow hedges; only effective hedge relationships allowed.",
+        "evidence": "Proxy: North America revenue ₹10,961.59 Mn of ₹43,083.73 Mn (segment note). Outstanding forwards USD 93.93 Mn (FY25 109.55 Mn); cash flow hedge reserve ₹(238.24) Mn; 1% INR/USD move = ₹29.70 Mn PAT."
+      },
+      "pli_scheme": {
+        "is_beneficiary": true,
+        "revenue_pct": null,
+        "evidence": "Board's report 4.4: received PLI-Auto certification from Ministry of Heavy Industries for 3 more products in FY26 (2 traction motors for e-3W, 1 for e-2W) for availing incentive. PLI incentive amount not separately disclosed (export/other incentive ₹746.95 Mn)."
+      },
+      "confidence": "High"
+    },
+    "COFORGE": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": null,
+        "export_pct": null,
+        "export_us_pct": 57,
+        "export_europe_pct": 29,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Segment note 33 (₹ Mn): Americas 93,344 (56.9%), EMEA 47,425 (28.9%), Rest of World 23,258 (14.2%, includes India + APAC; India no longer reported separately), total 164,027. India revenue not disclosed at consolidated level; BRSR: exports 81% of standalone turnover. IT services exporter; no China+1 / supply-chain framing."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": "Not disclosed. Board's report: 'Govt. outside India vertical grew 23.2%' (public sector clients mainly overseas, e.g. UK/Australia); vertical revenue share not given."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": 93,
+        "evidence": "Risk note: borrowings 'principally denominated in INR, USD and GBP in floating rates'. Total borrowings ₹3,997 Mn (non-current 1,167 + current 2,830; WCDL 2,048, THOR-linked loan 734, vehicle loans 7.9-9.05% fixed). +50bp PBT impact INR 5.35/USD 4.89/THB 8.26 Mn implies ~₹3,700 Mn floating (~93%, derived). Low leverage."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 57,
+        "hedging_policy": "Hedges highly probable forecast foreign-currency sales up to 12 months ahead with forward contracts designated as cash flow hedges; 65% of expected FC sales hedged at 31-Mar-26 (75% prior year).",
+        "evidence": "Proxy: Americas revenue ₹93,344 Mn of ₹164,027 Mn (segment note). Note 28: USD/INR forwards notional ₹28,560 Mn at avg 90.15; cash flow hedging reserve ₹(1,902) Mn."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "confidence": "High"
+    },
+    "PERSISTENT": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 9,
+        "export_pct": 91,
+        "export_us_pct": 81,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": 11
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "IT services exporter (~91% revenue from customers outside India); AR cites geographic diversification and seeking scaled acquisitions in Europe, but no China+1 / supply-chain diversification framing. Set up a WFOE in China (Feb 27, 2026)."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Effectively debt-free: Group repaid outstanding borrowings in prior year; net debt negative (₹-3,752.68 Mn), gearing -4.79% at Mar 31, 2026 (capital management note)."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": 81,
+        "hedging_policy": "Plain-vanilla USD forward contracts against expected future receivables / highly probable forecast sales, designated as cash flow hedges, maturing within 12 months; USD 500 Mn (₹45,366.58 Mn) outstanding at Mar 31, 2026 vs USD 300 Mn.",
+        "evidence": "Proxy: North America revenue ₹118,935.49 Mn of ₹147,484.49 Mn (80.6%) per consolidated geographic note; risk note: around 80-90% of foreign currency exposure is in USD. Unhedged USD trade receivables ₹17,277.50 Mn."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "confidence": "High"
+    },
+    "HAL": {
+      "report_year": "FY2025-26",
+      "geography": {
+        "domestic_pct": 98,
+        "export_pct": 2,
+        "export_us_pct": null,
+        "export_europe_pct": null,
+        "export_asia_ex_china_pct": null,
+        "export_other_pct": null
+      },
+      "china_plus_one": {
+        "narrative_present": false,
+        "strength": "weak",
+        "evidence": "Directors' Report: export sales ₹50,131 lakh (vs ₹39,992 lakh) to 13 countries incl. Guyana, UK, USA, Russia, Malaysia; new channel partners in Africa, Middle East, SE Asia. No China+1/supply-chain diversification framing; BRSR: exports 1.58% of turnover."
+      },
+      "rural": {
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "govt_capex": {
+        "revenue_pct": 97,
+        "evidence": "Consolidated financial risk note (credit risk): Group derived 97% (PY 97%) of total sales from the Indian Defence Services under MoD contracts; debtors predominantly Government of India / CPSUs."
+      },
+      "rate_sensitive": {
+        "floating_rate_liability_pct": null,
+        "evidence": "Debt-free: capital management note shows Debt ₹0 (debt-equity 0.00:1) at Mar 31, 2026 and Mar 31, 2025."
+      },
+      "crude_exposure": {
+        "raw_material_pct": null,
+        "evidence": null
+      },
+      "inr_exposure": {
+        "usd_revenue_pct": null,
+        "hedging_policy": "No derivative hedging disclosed; FX risk arises mainly from imports and fluctuations are in general reimbursed by customers under contract terms. Unhedged exposures disclosed.",
+        "evidence": "Consol. risk note: unhedged USD receivables ₹26,414 lakh vs USD payables ₹1,45,337 lakh; EUR payables ₹72,353 lakh, GBP payables ₹66,300 lakh at Mar 31, 2026. Exports ₹50,131 lakh of ₹33,08,882 lakh revenue (Note 36)."
+      },
+      "pli_scheme": {
+        "is_beneficiary": false,
+        "revenue_pct": null,
+        "evidence": null
+      },
+      "confidence": "High"
+    },
+    "NYKAA": {
+      "report_year": "FY2025-26",
       "geography": {
         "domestic_pct": 99,
         "export_pct": 1,
@@ -188,19 +747,19 @@
       "china_plus_one": {
         "narrative_present": false,
         "strength": "none",
-        "evidence": "Aditya Infotech (CP Plus) sources approximately 90% of its surveillance camera components from China (CMOS sensors, SoCs, modules). Despite operating in a segment where Chinese brands (Hikvision, Dahua) face government procurement bans, CP Plus is NOT a China+1 beneficiary — it is heavily China-dependent for manufacturing inputs. Revenue ~99% domestic with <1% exports. FY25 revenue ₹4,221 Cr. The company benefits from India-made branding but its supply chain remains China-centric; any disruption to China component supply would be material."
+        "evidence": "Negligible export business (outside India revenue ₹55.11 cr of ₹10,022.35 cr). Risk section mentions expanding domestic vendor base and diversifying international sourcing to reduce import dependence, but this is import-side, no China+1 export framing."
       },
       "rural": {
         "revenue_pct": null,
-        "evidence": null
+        "evidence": "No rural revenue % disclosed. Shareholder letter: Tier 2 and Tier 3 cities contribute nearly 60% of Beauty sales; MD&A: more than two-thirds of 313 stores in non-metro markets."
       },
       "govt_capex": {
         "revenue_pct": null,
-        "evidence": "CP Plus supplies surveillance systems to government offices, Smart City projects, Indian Railways, police departments, and public safety installations. Government procurement is a meaningful revenue source but specific % not disclosed."
+        "evidence": null
       },
       "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
+        "floating_rate_liability_pct": 92,
+        "evidence": "Consol. notes 21/25: borrowings ₹747.21 cr (term loans ₹47.22 cr + WC loans ₹637.74 cr at MCLR/Repo-linked rates + 9.25% fixed NCDs ₹62.50 cr). Floating ≈ ₹684.7 cr (consistent with ±50bp sensitivity of ₹3.42 cr on PBT) = ~92%."
       },
       "crude_exposure": {
         "raw_material_pct": null,
@@ -208,362 +767,18 @@
       },
       "inr_exposure": {
         "usd_revenue_pct": null,
-        "hedging_policy": null,
-        "evidence": "Near-fully domestic business (~99% of revenue from India market). Export share <1% and USD revenue negligible. FY25 revenue ₹4,221 Cr; net profit ₹368 Cr (includes ~₹249 Cr one-time non-cash gain). USD exposure is primarily on the import side (component sourcing from China in USD)."
+        "hedging_policy": "FX exposure mainly on trade payables/vendor advances for imported beauty & fashion brands; hedged via forward contracts on purchases matched to the hedged exposure; exposure deemed not material.",
+        "evidence": "Consol. risk note: forward contracts to purchase USD 0.35 Mn-equivalent (₹33.35 cr), EUR ₹5.18 cr; unhedged USD trade payables ₹9.47 cr at Mar 31, 2026. Business does not involve material foreign currency transactions."
       },
       "pli_scheme": {
         "is_beneficiary": false,
         "revenue_pct": null,
         "evidence": null
       },
-      "confidence": "Medium"
+      "confidence": "High"
     },
-    "RRKABEL": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 74,
-        "export_pct": 26,
-        "export_us_pct": 2.5,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": true,
-        "strength": "moderate",
-        "evidence": "RR Kabel exports cables to international markets (~26% of revenue). Western buyers are actively qualifying Indian cable suppliers amid concerns about Chinese cable product quality and supply chain resilience. RR Kabel has been gaining new export customers in the Middle East and Europe in this context. Export growth is consistent with the China+1 qualification wave for Indian cable manufacturers. Annual report FY2024-25 PDF was located but not accessible for direct extraction."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "RR Kabel supplies cables for power transmission, industrial, and residential infrastructure. Government infrastructure capex drives demand for power cables but exact revenue % not disclosed."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": "Cable insulation materials (PVC, XLPE) are petroleum-derived and crude-linked, alongside copper/aluminium conductors. PVC/XLPE are crude-linked but % of total raw material cost not disclosed."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 15,
-        "hedging_policy": null,
-        "evidence": "Export revenue ~26% of FY25 revenue; FY25 highest-ever ₹9,722 Cr (+27.6% YoY). Wires and Cables segment ~90% of total revenue. Export markets: Middle East, Europe; US exports ~2.5% of total revenue. USD + EUR denominated. USD revenue estimated ~15% of total."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Low"
-    },
-    "HSCL": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 73,
-        "export_pct": 27,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": true,
-        "strength": "moderate",
-        "evidence": "Himadri Speciality Chemical is positioning itself as a 'China Plus One global supplier' for advanced battery anode materials (lithium-ion EV batteries). Export revenue ~26.81% of total per Equitymaster analysis of FY25 AR; exports to 61 countries (expanded from 56 in prior year). Anode material business targets global EV battery manufacturers seeking non-Chinese supply. Company approved setting up a subsidiary in China for global expansion — indicating dual-track engagement with China alongside the C+1 positioning narrative."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": "Primary raw material is coal tar (a by-product of coal/coke at steel plants) — a coal derivative, not crude oil. Coal tar pitch is ~70% of product portfolio; carbon black and specialty chemicals make up the remainder. No significant petroleum/crude-linked raw material exposure."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 20,
-        "hedging_policy": null,
-        "evidence": "Export revenue ~26.81% of total per FY25 AR analysis. FY25 revenue ~₹3,800-4,000 Cr (FY26 consolidated ₹4,661 Cr; EBITDA grew from ₹847 Cr FY25 to ₹1,006 Cr FY26). Exports to 61 countries across Asia, Europe, and Americas. USD revenue estimated ~20% of total."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "SYRMA": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 77,
-        "export_pct": 23,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": true,
-        "strength": "moderate",
-        "evidence": "Syrma SGS Technology is a leading EMS company benefiting from 'Make in India' and global supply chain diversification from China. Export revenue was ~23% of FY25 revenue. Company cites global electronics supply chain diversification as a growth driver. FY25 revenue ₹3,836 Cr (+19.4% YoY); net profit ₹185 Cr (+48.3% YoY). EMS sector broadly benefits from the China+1 trend as global OEMs qualify Indian manufacturing alternatives."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "Syrma SGS serves defence electronics customers including DRDO-linked programs. Government defence procurement drives a portion of revenue. Specific % not disclosed."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 15,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹3,836 Cr. Export revenue ~23% of revenue, primarily to US and European customers under global EMS contracts. USD revenue estimated ~15% of total."
-      },
-      "pli_scheme": {
-        "is_beneficiary": true,
-        "revenue_pct": null,
-        "evidence": "Syrma SGS received PLI (Production Linked Incentive) approval for the MedTech business, enabling expansion in healthcare electronics manufacturing. Company also benefits from SPECS scheme for electronics. PLI-linked revenue is in early stages and not yet material in FY25."
-      },
-      "confidence": "Medium"
-    },
-    "ELGIEQUIP": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 54,
-        "export_pct": 46,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "weak",
-        "evidence": "Elgi Equipments is the 6th largest air compressor manufacturer globally and 2nd largest in India. Exports ~46% of consolidated revenue through subsidiaries in Americas, Europe, Australia. Competes with Chinese compressor brands in global markets. No explicit China+1 narrative found; the company's international strategy pre-dates the China+1 trend."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 15,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹3,510 Cr; India standalone ₹1,899 Cr (54%); international subsidiaries ₹1,611 Cr (~46%). Americas, Europe, Australia subsidiaries generate local-currency revenue. Americas (USD) estimated ~15-18% of consolidated revenue; Europe (EUR) ~15%; Australia (AUD) ~6-8%. USD revenue estimated ~15% of consolidated. In FY26, consolidated grew to ₹3,951 Cr (+13%)."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Low"
-    },
-    "VBL": {
-      "report_year": "CY2024",
-      "geography": {
-        "domestic_pct": 72,
-        "export_pct": 28,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": 3,
-        "export_other_pct": 25
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": "Varun Beverages distributes PepsiCo products (Pepsi, Mountain Dew, Sting, Lay's) across India including rural and semi-urban markets. Rural distribution is part of PepsiCo India expansion strategy but specific rural revenue % not disclosed."
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": "PET resin (petroleum-derived) used for bottles is a key raw material alongside sugar, concentrate, and caps. PET is crude-linked but specific % of total raw material cost not disclosed."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 20,
-        "hedging_policy": null,
-        "evidence": "CY2024 consolidated revenue ₹20,008 Cr (+24.7% YoY). India 72% (~₹14,406 Cr); International 28% (~₹5,602 Cr). International: South Africa (BevCo acquisition, 12.5% volume growth first year), Zimbabwe, Morocco, Zambia, Nepal, Sri Lanka, DRC (new). Nepal/Sri Lanka ~3% of total; Africa/Middle East ~25%. International volume grew 23.2% in CY2024 (India +11.4%). USD revenue estimated ~20% of total (Africa USD-denominated + Middle East). Note: Varun Beverages follows January–December calendar year."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Low"
-    },
-    "THANGAMAYL": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 100,
-        "export_pct": 0,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": "Thangamayil Jewellery operates primarily in Tamil Nadu with strong presence in tier-2/tier-3 towns and semi-urban markets. ICRA notes 'long presence and strong brand recall in Tamil Nadu.' Plans to open eight mid-level retail outlets across Tamil Nadu targeting semi-urban customers. Specific rural revenue % not disclosed."
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 0,
-        "hedging_policy": null,
-        "evidence": "100% domestic jewellery retailer operating in Tamil Nadu. No export or international revenue. Revenue driven by gold price appreciation and volume. FY25 operating income grew ~16–18% YoY."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "MARICO": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 76,
-        "export_pct": 24,
-        "export_us_pct": 2,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": 5,
-        "export_other_pct": 17
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": "Marico has a large rural distribution network for Parachute coconut oil, Saffola, and Nihar brands, particularly strong in rural Bengal, Odisha, and South India. Rural distribution is a strategic priority cited in annual reports but specific rural revenue % not disclosed."
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": 18,
-        "evidence": "Marico's own risk disclosure states: 'direct exposure to volatile crude derivatives is limited to about 18–20% of its total raw material base.' Primary crude-linked inputs are HDPE packaging and specialty wax/polymer additives. Main inputs — copra and vegetable oils — are not crude-derived."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 10,
-        "hedging_policy": "Board-approved hedging policy; translation risk unhedged",
-        "evidence": "FY25 consolidated revenue ₹10,831 Cr (+12% YoY; first time crossing ₹10,000 Cr). Q4 FY25: India ₹2,068 Cr (76%); International ₹662 Cr (24%). Full-year India ~76%, International ~24% (~₹2,600 Cr). International: Bangladesh (largest single international market, BDT), Middle East (AED/USD ~5%), Africa (USD), South-East Asia (VND/MYR ~3%), USA (~2%). Constant currency international growth 14% in FY25. USD revenue estimated ~10% of total (Middle East + partial Africa)."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "NMDC": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 100,
-        "export_pct": 0,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "NMDC is a Navratna PSU under Ministry of Steel (100% GoI owned) and India's single largest iron ore producer (~25–30% domestic market share). Iron ore sold to domestic steel producers including PSUs (SAIL) and private players (Tata Steel, JSW Steel, JSPL). Demand is driven by domestic steel sector capex and production growth. H1 FY26 turnover ₹12,895 Cr, PAT ₹3,663 Cr. Q2 FY26 production 10.21 MT, sales 10.72 MT."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 0,
-        "hedging_policy": "All revenue in INR from domestic sales",
-        "evidence": "NMDC sells all iron ore domestically to Indian steel manufacturers — 100% INR-denominated revenue. Sixth-largest iron ore producer globally but no meaningful export revenue. FY25 annual revenue estimated ~₹22,000–24,000 Cr based on quarterly run rates."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "SOLARINDS": {
-      "report_year": "FY2024-25",
+    "MANKIND": {
+      "report_year": "FY2025-26",
       "geography": {
         "domestic_pct": 86,
         "export_pct": 14,
@@ -574,141 +789,12 @@
       },
       "china_plus_one": {
         "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": 18,
-        "evidence": "Defence sector contributed approximately 18% of consolidated FY2025 revenue (up from 9% in FY2024), driven by Pinaka Multi-Barrel Rocket Launcher System (MLRS), Nagastra-I loitering munitions, 155mm artillery shells, and UAV/anti-drone systems under Indian government defence contracts. Industrial explosives (72% of FY25 revenue) also serve government infrastructure and mining projects. Highest-ever order book of ~₹21,000 Cr of which ~₹18,000 Cr is from defence."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 12,
-        "hedging_policy": null,
-        "evidence": "International/overseas explosives revenue crossed ₹1,000 Cr in FY25; export defence orders of ₹1,076 Cr booked. FY25 total revenue estimated ~₹7,100 Cr. Export ~14% of consolidated revenue. International explosives sales to mining markets in Africa, Middle East, and SE Asia; defence exports in USD. Revenue CAGR ~30% over FY2021–FY2025."
-      },
-      "pli_scheme": {
-        "is_beneficiary": true,
-        "revenue_pct": null,
-        "evidence": "Solar Industries is a confirmed beneficiary of the Defence PLI (Production Linked Incentive) scheme under Ministry of Defence. Company manufactures defence explosives, Pinaka rockets, loitering munitions, and ammunition under defence PLI. PLI incentives support indigenisation of defence manufacturing under Atmanirbhar Bharat."
-      },
-      "confidence": "Medium"
-    },
-    "VIJAYA": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 100,
-        "export_pct": 0,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": 0,
-        "evidence": "Vijaya Diagnostic Centre is explicitly debt-free (zero long-term debt). Net cash company as of FY25. Floating rate liability percentage is 0% — company carries no interest-bearing debt."
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 0,
-        "hedging_policy": null,
-        "evidence": "Vijaya Diagnostic Centre is a pure-play domestic diagnostics chain (pathology + radiology) operating in South India (Telangana, Andhra Pradesh, NCR). FY25 revenue ₹680 Cr (+24.4% YoY; organic growth 18.9%). Revenue is 100% from domestic patients; >95% B2C (direct cash + insurance). No international or export revenue."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "SHRIPISTON": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 83,
-        "export_pct": 17,
-        "export_us_pct": 1.7,
-        "export_europe_pct": 5.3,
-        "export_asia_ex_china_pct": 2.2,
-        "export_other_pct": 7.8
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "weak",
-        "evidence": "Shriram Pistons exports to 45+ countries across 5 continents (17% of FY25 revenue). No explicit China+1 narrative; primary focus is on OEM supply to domestic auto manufacturers (52%) and aftermarket (26%). Export split: Europe 5.3%, US 1.7%, Asia ex-China 2.2%, Other 7.8% of total revenue."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": null
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 10,
-        "hedging_policy": null,
-        "evidence": "FY25 revenue ₹3,550 Cr (+15% YoY). Revenue mix: OEM 52%, Aftermarket 26%, Export 17%, Non-automotive 5%. Domestic total 83%; exports 17% to 45+ countries. Export: US 1.7%, Europe 5.3%, Asia ex-China 2.2%, Other 7.8%. 9 manufacturing units and 5 assembly plants. USD revenue estimated ~10% of total (US + Middle East portion of Other). Net income ₹507 Cr (+14% YoY)."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": "Shriram Pistons explicitly did NOT join the Auto Components PLI scheme. Company confirmed non-participation in available disclosures."
-      },
-      "confidence": "Medium"
-    },
-    "LAURUSLABS": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 40,
-        "export_pct": 60,
-        "export_us_pct": 18,
-        "export_europe_pct": 16,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": 26
-      },
-      "china_plus_one": {
-        "narrative_present": true,
         "strength": "moderate",
-        "evidence": "Laurus Labs is a major API manufacturer competing directly with Chinese API suppliers globally; world's leading third-party supplier of antiretroviral APIs (serving Africa and global health programs). CDMO business grew 49% YoY in FY25 as global pharma innovators diversify manufacturing from China. Indian API manufacturers structurally benefit from supply chain diversification. FY25 revenue ₹5,554 Cr (+10% YoY); EBITDA margin 20.1%."
+        "evidence": "MD&A: international business revenue +34.5% YoY to ₹2,061 cr (14% of revenue; organic +8.6%, rest from full-year BSV consolidation); expanding into semi-regulated/emerging markets and new geographies. No China+1 framing; AR instead cites China as a hub for in-licensing innovative biopharma assets."
       },
       "rural": {
         "revenue_pct": null,
-        "evidence": null
+        "evidence": "No rural-only revenue % disclosed. AR: 44% of sales (prescription share) from Tier II-VI cities and rural areas vs 34% for IPM; 47% presence across Tier II-VI and rural markets."
       },
       "govt_capex": {
         "revenue_pct": null,
@@ -716,38 +802,38 @@
       },
       "rate_sensitive": {
         "floating_rate_liability_pct": null,
-        "evidence": null
+        "evidence": "Consol. interest-rate risk note applies 1% sensitivity (₹62.04 cr) to entire borrowings of ₹6,204.34 cr (non-current ₹2,821.23 cr + current ₹3,383.11 cr) without a fixed/floating split; NCDs ₹4,970.56 cr carry fixed coupons (~8.6-8.8%), WCDL/term loans partly T-Bill/MCLR linked."
       },
       "crude_exposure": {
         "raw_material_pct": null,
-        "evidence": null
+        "evidence": "Commodity price risk note: API/raw material prices fluctuate with commodity cycles and raw materials are the largest portion of cost of revenues; no derivatives for commodity prices. MD&A mentions crude oil volatility only at macro level."
       },
       "inr_exposure": {
-        "usd_revenue_pct": 35,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹5,554 Cr; exports ~60% of total. Segment mix: API (ARVs, oncology, cardiovascular) ~37%; FDF/Generics (US regulated + emerging markets) ~35%; CDMO (synthesis for global innovators) ~28%. Export: US 18%, Europe 16%, Other/Africa 26%. USD revenue estimated ~35% of total (US generics + Africa ARVs in USD + global CDMO contracts). 110+ active CDMO projects; 70 US DMFs filed; approved by USFDA, EMA, WHO, TGA."
+        "usd_revenue_pct": null,
+        "hedging_policy": "Group evaluates FX exposure from foreign-currency revenue/expenses under established risk policies; risk matrix cites hedging strategies and proactive planning; no material derivative contracts disclosed at year-end (exposures shown unhedged).",
+        "evidence": "Consol. FX note Mar 31, 2026: USD receivables ₹211.20 cr, USD payables ₹95.89 cr, EUR receivables ₹42.44 cr; 1% INR move = ~₹2.11 cr PBT impact on USD receivables. Exports ₹2,061.27 cr of ₹14,277.64 cr revenue."
       },
       "pli_scheme": {
-        "is_beneficiary": true,
+        "is_beneficiary": false,
         "revenue_pct": null,
-        "evidence": "Laurus Labs is a confirmed PLI Bulk Drugs beneficiary under the PLI scheme for Key Starting Materials (KSMs), Drug Intermediates (DIs), and Active Pharmaceutical Ingredients (APIs). The scheme supports domestic manufacturing of critical pharma raw materials to reduce import dependence on China."
+        "evidence": "PLI mentioned only in industry overview (bulk drug PLI); no company approval/incentive disclosed."
       },
-      "confidence": "Medium"
+      "confidence": "High"
     },
-    "WELCORP": {
-      "report_year": "FY2024-25",
+    "APLLTD": {
+      "report_year": "FY2025-26",
       "geography": {
-        "domestic_pct": 67,
-        "export_pct": 33,
-        "export_us_pct": 25,
+        "domestic_pct": 37,
+        "export_pct": 63,
+        "export_us_pct": 30,
         "export_europe_pct": null,
         "export_asia_ex_china_pct": null,
-        "export_other_pct": 8
+        "export_other_pct": 33
       },
       "china_plus_one": {
         "narrative_present": false,
-        "strength": "none",
-        "evidence": null
+        "strength": "moderate",
+        "evidence": "MD&A: US generics +13% (₹2,206 cr, 15 launches), RoW +20% (₹1,494 cr; Europe, Canada, Australia, Chile, Brazil). Industry section cites supply-chain reconfiguration/API diversification; risk matrix: multi-vendor sourcing, backward integration, new Indore facility for geographic diversification. No explicit China+1 revenue attribution; notes Chinese platforms eroding API pricing."
       },
       "rural": {
         "revenue_pct": null,
@@ -755,113 +841,27 @@
       },
       "govt_capex": {
         "revenue_pct": null,
-        "evidence": "Welspun Corp supplies large-diameter pipes to domestic oil & gas pipeline projects (ONGC, GAIL, HPCL city gas distribution expansion). Government-linked domestic pipeline capex is a key revenue driver, % not disclosed."
+        "evidence": null
       },
       "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
+        "floating_rate_liability_pct": 78,
+        "evidence": "Consol. note: borrowings ₹1,360.86 cr (WC loans ₹219.49 + ₹699.12 cr, CP ₹300 cr, LT debt). Floating-rate loan facilities; 50bp change = ₹5.30 cr interest, implying ~₹1,060 cr floating (= borrowings ex-₹300 cr CP) ≈ 78% (derived)."
       },
       "crude_exposure": {
         "raw_material_pct": null,
-        "evidence": "Primary raw material is hot rolled coils (HRC, steel) — not crude-linked. Minor crude-linked coating materials (coal tar epoxy, PE coating)."
+        "evidence": "No crude-linked % disclosed. Commodity risk: imports API/intermediates/KSM prone to price risk; no hedging except strategic procurement; API backward integration covers >half of internal formulation needs."
       },
       "inr_exposure": {
         "usd_revenue_pct": 30,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹13,978 Cr. India operations revenue ₹9,340 Cr (67%); International (outside India, primarily USA subsidiary) ₹4,638 Cr (33%). USA subsidiary ~25% of total revenue (USD-denominated); Middle East/other exports ~8%. Order book ₹19,553 Cr as of March 2025. Welspun USA bagged two orders for US natural gas/NGL pipelines ~USD 715 million. USD revenue estimated ~30% of total. EBITDA ₹1,858 Cr (record); PAT ₹1,908 Cr (+72% YoY)."
+        "hedging_policy": "Net forex earner; hedges a certain percentage of net forex earnings and keeps the balance open; uses FX option/forward contracts (not designated as hedges) for mitigation, not speculation.",
+        "evidence": "Proxy: US operations revenue ₹2,206 cr of ₹7,344.90 cr consolidated (MD&A). Segment note: India ₹2,745.21 cr / Outside India ₹4,599.69 cr. FX note: USD receivables ₹1,162.44 cr, USD payables ₹132.54 cr; 5% INR move ≈ ₹57.07 cr."
       },
       "pli_scheme": {
         "is_beneficiary": false,
         "revenue_pct": null,
-        "evidence": null
+        "evidence": "PLI mentioned only in industry/chairman commentary. Revenue note shows unexplained 'Government Incentive' ₹50.00 cr (PY ₹50.00 cr) under other operating revenue, not identified as PLI."
       },
-      "confidence": "Medium"
-    },
-    "KEI": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 87,
-        "export_pct": 13,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": false,
-        "strength": "none",
-        "evidence": null
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "KEI Industries supplies cables to government infrastructure projects: urban/rural electrification, solar power projects, highways/tunnelling, railway and metro projects, and refinery expansion. Government infra capex is a significant demand driver. Strategic decision to scale down EPC while growing institutional W&C segment. Revenue % from government projects not disclosed."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": null,
-        "evidence": "Cables use PVC/XLPE insulation (petroleum-derived) alongside copper/aluminium conductors. PVC/XLPE are crude-linked; specific % of total RM cost not disclosed."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 10,
-        "hedging_policy": null,
-        "evidence": "FY25 revenue ₹9,736 Cr (+20% YoY). Segment: cables 64%, house wires 30%, EPC 4%, SS wires 2%. Export ~13% of revenue (~₹1,266 Cr), primarily Middle East (USD). Company has net foreign currency receivables (exports > FX imports) for last 4 consecutive fiscals FY2022–FY2025 per ICRA. USD revenue estimated ~10% of total."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
-    },
-    "APARINDS": {
-      "report_year": "FY2024-25",
-      "geography": {
-        "domestic_pct": 67.2,
-        "export_pct": 32.8,
-        "export_us_pct": null,
-        "export_europe_pct": null,
-        "export_asia_ex_china_pct": null,
-        "export_other_pct": null
-      },
-      "china_plus_one": {
-        "narrative_present": true,
-        "strength": "moderate",
-        "evidence": "Apar Industries is the world's largest aluminium and alloy conductor manufacturer. Export revenue 32.8% of FY25 consolidated revenue of ₹18,581 Cr (all-time high, +15% YoY). Apar FY24 AR quotes 'Western interest in diversifying supply chain away from China' as a demand tailwind for Indian conductor exports. Global utilities are qualifying Indian manufacturers as alternative to Chinese suppliers. Apar benefits from this trend as a world-class Indian conductor exporter. Domestic revenue grew 40.9% YoY in FY25."
-      },
-      "rural": {
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "govt_capex": {
-        "revenue_pct": null,
-        "evidence": "Apar's conductors power transmission and distribution infrastructure; state and central utilities are primary buyers domestically. Transformer oil serves Indian power utilities. Significant exposure to government-linked power T&D capex but exact revenue % from government projects not disclosed."
-      },
-      "rate_sensitive": {
-        "floating_rate_liability_pct": null,
-        "evidence": null
-      },
-      "crude_exposure": {
-        "raw_material_pct": 25.7,
-        "evidence": "Apar's specialty oils/lubricants segment (transformer oil, industrial lubricants, auto lubricants) contributes approximately 25.7% of consolidated FY25 revenue; base oil (crude-derived) is the primary input for this segment, making its gross margins crude-price-sensitive. Conductors (48% of revenue, aluminium/alloy-based) and cables (27%, copper/PVC) have partial but smaller crude-linked RM exposure."
-      },
-      "inr_exposure": {
-        "usd_revenue_pct": 22,
-        "hedging_policy": null,
-        "evidence": "FY25 consolidated revenue ₹18,581 Cr (highest-ever). Export revenue 32.8% = ₹6,095 Cr. Business: conductors 48%, specialty oils 25.7%, cables ~26%. Export markets: USA, Middle East, Africa (conductors); SE Asia (specialty oils). USD revenue estimated ~22% of total (Middle East + partial USA conductor exports + specialty oil exports to USD markets)."
-      },
-      "pli_scheme": {
-        "is_beneficiary": false,
-        "revenue_pct": null,
-        "evidence": null
-      },
-      "confidence": "Medium"
+      "confidence": "High"
     }
   },
   "skipped": []
