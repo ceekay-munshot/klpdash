@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-06-06T00:00:00Z",
+  "generated_at": "2026-12-19T18:36:51Z",
   "source": "Macro indicators refresh — Claude.ai routine",
   "indicators": {
     "gdp_yoy": {
-      "value": 7.8,
+      "value": 7.9,
       "trending_up": true,
-      "source": "MOSPI Provisional Estimates of National Income FY2025-26 (Q4 Jan–Mar 2026), new base year 2022-23 series, released June 5, 2026. Q4 'climbed to 7.8%'; full-year FY26 at 7.7%.",
-      "as_of": "2026-06-05",
+      "source": "MoSPI Press Note on Quarterly Estimates of GDP for Q2 (Jul–Sep) FY2026-27, released 30 Nov 2026: 'Real GDP has been estimated to grow by 7.9% in Q2 of FY 2026-27' (vs 7.8% in Q1 FY27, released 31 Aug 2026). H1 FY27 at 7.9%; GFCF +10.4%.",
+      "as_of": "2026-11-30",
       "confidence": "High"
     },
     "cpi": {
-      "value": 3.48,
-      "source": "MOSPI Consumer Price Index Press Release, April 2026 (provisional, base year 2024); embargoed until 4 PM on May 12, 2026. May 2026 data due June 12, 2026.",
-      "as_of": "2026-05-12",
+      "value": 6.17,
+      "source": "MoSPI Press Release of CPI (base 2024=100) for November 2026, dated 14 Dec 2026: all-India YoY CPI inflation 6.17% (provisional), up from 6.09% in Oct 2026; food inflation (CFPI) 9.04%. Above RBI's 6% upper tolerance band.",
+      "as_of": "2026-12-14",
       "confidence": "High"
     },
     "gsec10y": {
-      "value": 7.12,
-      "trend": "rising",
-      "source": "CCIL Tenorwise Indicative Yields via DealPlexus/CEIC: 10Y benchmark at 7.00% on June 2, rising to 7.12% on June 6, 2026. Yield range-bound but ticking up from recent 7.00% base.",
-      "as_of": "2026-06-06",
+      "value": 7.24,
+      "trend": "stable",
+      "source": "India 10Y benchmark G-Sec yield closed ~7.24% on 18 Dec 2026 (Trading Economics; corroborated by Investing.com close 7.244 and MacroMicro 7.24). Down ~4 bps over the past month — broadly range-bound near 7.2% despite the 4 Dec RBI rate hike. CCIL/RBI WSS not directly reachable; secondary market-data sources used.",
+      "as_of": "2026-12-18",
       "confidence": "Medium"
     },
     "rate_cut_cycle": {
       "active": false,
-      "note": "RBI MPC held repo rate at 5.25% on June 5, 2026 (third consecutive hold; unanimous decision); neutral policy stance maintained. Cumulative 125 bps eased Feb–Dec 2025 remains paused. Elevated energy prices and sticky FY27 CPI outlook limit near-term cuts.",
-      "source": "RBI MPC Resolution June 5, 2026 — repo rate held at 5.25%, neutral stance (via Upstox market news; Business Standard RBI June MPC coverage).",
-      "as_of": "2026-06-05",
+      "note": "RBI MPC (Dec 2–4, 2026) HIKED the repo rate by 50 bps to 6.00% (5–1 vote; one member preferred 25 bps) and retained a 'calibrated tightening' stance after CPI breached the 6% upper tolerance limit. RBI is in a tightening cycle, not a cut cycle.",
+      "source": "RBI Monetary Policy Statement 2026-27 — Resolution of the MPC, December 2 to 4, 2026 (rbi.org.in press release prid=64116, dated 4 Dec 2026).",
+      "as_of": "2026-12-04",
       "confidence": "High"
     },
     "gov_capex": {
       "active": true,
-      "note": "Centre's FY26 capex reached 76.9% of Revised Estimates in Apr–Jan (vs 61.7% pace in FY25); FY27 Union Budget targets ₹12.2 lakh crore capex (+9% vs FY26 BE), with defence, railways and roads accounting for 67.6% of budgeted outlay. Capex-led growth strategy continues into FY27.",
-      "source": "CGA Monthly Expenditure Report (Apr–Jan FY26) via Business Standard (March 6, 2026); Budget 2026-27 capex analysis (Business Standard, Feb 1, 2026).",
-      "as_of": "2026-03-06",
+      "note": "Centre spent ₹7.05 lakh crore (57.7% of FY27 BE of ₹12.2 lakh crore) on capex in Apr–Oct 2026 per CGA provisional data, vs 55.1% pace a year earlier; Finance Ministry reportedly pushing ministries to accelerate Q3–Q4 spending, and FY28 Budget expected to at least retain the ₹12.2 lakh crore outlay. States' capex is lagging.",
+      "source": "CGA monthly accounts (Oct 2026, provisional) as reported by Business Today, 3 Dec 2026 ('Centre may retain current capex outlay in Budget FY28').",
+      "as_of": "2026-12-03",
       "confidence": "Medium"
     },
     "china_plus_one": {
       "active": true,
-      "note": "Manufacturing FDI +18% YoY in FY25 to USD 19.04 bn; India eased FDI rules in Mar 2026 for limited Chinese investment in electronics and capital goods to deepen supply-chain integration; PLI scheme and China+1 sourcing thesis remain active. BusinessToday analysis (Jun 2, 2026) confirms manufacturing diversification to India is ongoing.",
-      "source": "BusinessToday — 'Can China+1 help India create millions of jobs?' (June 2, 2026); CNBC — India relaxes Chinese FDI rules (March 11, 2026).",
-      "as_of": "2026-06-02",
-      "confidence": "High"
+      "note": "India's electronics exports rose 44% YoY to US$32 bn in Apr–Sep 2026 (PIB factsheet, Nov 2026), with non-smartphone share broadening to 43.2%; ECMS outlay raised to ₹40,000 cr. Supply-chain diversification into India continues, though commentators flag rising dependence on Chinese components.",
+      "source": "PIB factsheet (ID 151208, Nov 2026) on electronics exports, as cited by Asia Times, 1 Dec 2026 ('India's export boom ties it ever tighter to China's supply chains'). PIB page itself returned 403.",
+      "as_of": "2026-12-01",
+      "confidence": "Medium"
     },
     "rural_recovery": {
       "signal": "weak",
-      "note": "IMD maintains below-normal SW Monsoon 2026 forecast at 90% of LPA; El Niño conditions with 92% probability; kharif sowing at risk in northern/central states (Punjab, Haryana, UP, MP); deficient rain in August–September likely. Southern states near-normal. Farm cash flows and food prices under pressure.",
-      "source": "IMD Updated Long-Range Forecast SW Monsoon 2026 (released May 29, 2026); BusinessToday rural economy analysis (May 29, 2026); AgroSpectrumIndia (April 15, 2026).",
-      "as_of": "2026-05-29",
-      "confidence": "High"
+      "note": "Rabi sowing at 53.6 mn ha as of 11 Dec 2026, 8.66% below last year; wheat area down 11.25% and gram down ~20%, following a below-normal, El Niño-hit SW monsoon. Food inflation at 9.04% (Nov) squeezes rural real incomes.",
+      "source": "Ministry of Agriculture & Farmers Welfare rabi sowing progress data (as of 11 Dec 2026), reported by Down To Earth on 14 Dec 2026; MoSPI CPI release 14 Dec 2026 for food inflation.",
+      "as_of": "2026-12-11",
+      "confidence": "Medium"
     },
     "put_call_ratio": {
-      "value": 0.96,
-      "source": "NSE Nifty 50 option chain aggregate (total put OI / total call OI) via NiftyInvest and NiftyTrader, as of June 4, 2026. Call OI 13.73 Cr, Put OI 13.14 Cr; PCR ≈ 0.957.",
-      "as_of": "2026-06-04",
-      "confidence": "Medium"
+      "value": 0.99,
+      "source": "Nifty 50 OI-based PCR across all expiries, end-of-day 18 Dec 2026 (WrightResearch Nifty PCR tracker; prior sessions 0.83/0.79/0.89). NiftyTrader shows 0.93 for the near (22 Dec) expiry. NSE option-chain API itself was unreachable (redirect/404).",
+      "as_of": "2026-12-18",
+      "confidence": "Low"
     }
   },
   "skipped": []
