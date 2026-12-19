@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T05:42:09.577Z",
+  "generated_at": "2026-12-19T05:32:04.188Z",
   "source": "Yahoo Finance (live) + NSE (live sentiment) + macro-context.json (slow-changing)",
   "live": {
     "crude_brent": {
-      "latest": 87.3,
+      "latest": 90.02,
       "latest_unit": "$/bbl",
-      "pct_change_30d": -5.06,
+      "pct_change_30d": -2.1,
       "trend": "falling",
-      "history_bars": 25
+      "history_bars": 24
     },
     "usdinr": {
-      "latest": 92.26,
+      "latest": 92.31,
       "latest_unit": "₹/$",
-      "pct_change_30d": -1.28,
+      "pct_change_30d": -1.06,
       "trend": "stable",
       "history_bars": 26
     },
     "india_vix": {
-      "latest": 13.82,
+      "latest": 13.39,
       "latest_unit": "",
-      "pct_change_30d": -10.94,
+      "pct_change_30d": -14,
       "trend": "falling",
       "history_bars": 24
     }
@@ -48,8 +48,8 @@
     "fii_signal_note": "FII net positive in 17 of last 20 reported trading days (auto-computed from rolling daily snapshots).",
     "put_call_ratio": 0.96,
     "put_call_ratio_note": "Latest NSE option-chain PCR (refreshed weekly by routine). Source: NSE Nifty 50 option chain aggregate (total put OI / total call OI) via NiftyInvest and NiftyTrader, as of June 4, 2026. Call OI 13.73 Cr, Put OI 13.14 Cr; PCR ≈ 0.957., as of 2026-06-04.",
-    "market_breadth_ad_ratio": 1.06,
-    "market_breadth_note": "264 advances vs 248 declines across 519 Nifty 500 stocks (computed from Yahoo OHLCV).",
+    "market_breadth_ad_ratio": 1.29,
+    "market_breadth_note": "292 advances vs 226 declines across 519 Nifty 500 stocks (computed from Yahoo OHLCV).",
     "fii_positive_days": 17,
     "fii_total_days": 20
   },
